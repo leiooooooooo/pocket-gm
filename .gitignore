@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local settings, logs and backups
+data/
+
+# Downloaded by setup.ps1
+bin/
+
+# chess.com's artwork, only used by the tests: not ours to redistribute
+bot/assets/pieces/
+tests/fixtures/
+
+# Build output
+build/
+dist/
+*.spec
